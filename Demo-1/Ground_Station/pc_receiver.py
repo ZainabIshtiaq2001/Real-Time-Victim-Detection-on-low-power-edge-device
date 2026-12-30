@@ -1,4 +1,4 @@
-# PC receiver for the ESP32-CAM WiFi feed: saves the person frames the ESP32-CAM sends over WiFi (TCP),
+# GROUND STATION receiving code: PC receiver for the ESP32-CAM WiFi feed. Saves the person frames the ESP32-CAM sends over WiFi (TCP),
 # plus an annotated copy with the detection boxes drawn, and a detections.csv log.
 # Tested end to end with the ESP32-CAM -> STM32N6 pipeline in this repo (Nov and Dec 2026).
 #
