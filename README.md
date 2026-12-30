@@ -6,7 +6,7 @@ Person detection for flood search and rescue, running on an STM32N6 (NPU) with a
 
 ## System
 <img src="Demo-1/Images/system_pipeline_and_wiring.png" width="380" alt="System pipeline and SPI wiring">
-<img src="Demo-1/Images/bench_setup.jpg" width="170" alt="Bench setup: ESP32-CAM, STM32N6 Nucleo and Arduino Mega with TFT">
+<img src="Demo-1/Images/bench_setup.jpg" width="260" alt="Bench setup: ESP32-CAM, STM32N6 Nucleo and Arduino Mega with TFT">
 
 ## Folders
 | Folder | Content |
