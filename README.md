@@ -5,9 +5,8 @@ Person detection for flood search and rescue, running on an STM32N6 (NPU) with a
 **Pipeline:** ESP32-CAM -> (SPI) -> STM32N6 YOLO INT8 detection -> boxes to an Arduino Mega TFT display, and person frames to a PC over WiFi.
 
 ## System
-![System pipeline and SPI wiring](Demo-1/Images/system_pipeline_and_wiring.png)
-
-![Bench setup: ESP32-CAM, STM32N6 Nucleo and Arduino Mega with TFT](Demo-1/Images/bench_setup.jpg)
+<img src="Demo-1/Images/system_pipeline_and_wiring.png" width="380" alt="System pipeline and SPI wiring">
+<img src="Demo-1/Images/bench_setup.jpg" width="170" alt="Bench setup: ESP32-CAM, STM32N6 Nucleo and Arduino Mega with TFT">
 
 ## Folders
 | Folder | Content |
